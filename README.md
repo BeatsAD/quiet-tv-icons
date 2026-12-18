@@ -1,6 +1,6 @@
 # Quiet TV 在线图标库
 
-Quiet TV 图标库提供苹果风格 72 款、拟物化 71 款和 Apple 原生 75 款。每款设计提供圆角矩形、圆角正方形和圆形，共 654 个形状版本及对应缩略图。全部为 RGBA 8-bit PNG，外轮廓以外透明。
+Quiet TV 图标库提供苹果风格 75 款、拟物化 74 款和 Apple 原生 75 款。每款设计提供圆角矩形、圆角正方形和圆形，共 672 个形状版本及对应缩略图。全部为 RGBA 8-bit PNG，外轮廓以外透明。
 
 | 形状 | 正式图 | 缩略图 |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Quiet TV 图标库提供苹果风格 72 款、拟物化 71 款和 Apple 原生 7
 
 下载顺序与 Quiet TV 在线更新一致：ghfast.top、gh-proxy.com、v4.gh-proxy.org，然后 GitHub Pages、GitHub Raw。第三方镜像可能不可用，客户端会依次回退并验证内容。
 
-`latest.signed.json` 为客户端目录，`catalog.json` 为网页目录，`public-key.der` 为公开验签密钥。原长方形图片路径 `images/apple/v1/` 保持不变，新增两种形状使用 `images/apple/v2/`，文件名分别为 `<id>-square.png` 和 `<id>-circle.png`。本批天气、媒体中心、电信 IPTV、文件管理器三种形状使用 `images/apple/v3/`。拟物化三种形状使用独立路径 `images/skeuo/v1/`，文件名为 `<id>-rectangle.png`、`<id>-square.png` 和 `<id>-circle.png`。原有苹果风格资源保持原路径和原字节。新增应用助手、通知、天光云影使用 `images/apple/v4/`。应用助手、通知、天光云影的拟物化使用 `images/skeuo/v2/`。当前目录 revision 为 15，应用匹配规则 revision 为 6；新增或修订使用新版本路径并递增目录 revision。私钥只保存在维护者本地。
+`latest.signed.json` 为客户端目录，`catalog.json` 为网页目录，`public-key.der` 为公开验签密钥。原长方形图片路径 `images/apple/v1/` 保持不变，新增两种形状使用 `images/apple/v2/`，文件名分别为 `<id>-square.png` 和 `<id>-circle.png`。本批天气、媒体中心、电信 IPTV、文件管理器三种形状使用 `images/apple/v3/`。拟物化三种形状使用独立路径 `images/skeuo/v1/`，文件名为 `<id>-rectangle.png`、`<id>-square.png` 和 `<id>-circle.png`。原有苹果风格资源保持原路径和原字节。新增应用助手、通知、天光云影使用 `images/apple/v4/`。应用助手、通知、天光云影的拟物化使用 `images/skeuo/v2/`。当前目录 revision 为 16，应用匹配规则 revision 为 7。新增或修订使用新版本路径并递增目录 revision。私钥只保存在维护者本地。
 
 苹果和拟物化共 137 个条目、411 个形状版本的正式图与缩略图均使用统一尺寸和固定轮廓。历史成品标准化新增资源位于 `images/apple/v7/`、`images/skeuo/v3/`，共迁移 241 个形状版本；其余 170 个已符合模板的版本复用原文件。主体与配色沿用原设计，只调整外部留白、补齐旧底板并应用统一轮廓；原有图片路径和字节全部保留。处理和复核规则见[裁剪工作台说明](tools/CROP.md)。
 
@@ -24,6 +24,8 @@ Quiet TV 图标库提供苹果风格 72 款、拟物化 71 款和 Apple 原生 7
 验证：`python3 tools/validate.py verify --root .`。CI 验证通过后才部署 GitHub Pages。
 
 新增或修订的苹果风格和拟物化图标使用[统一导出器](https://beatsad.github.io/quiet-tv-icons/tools/export.html)及[制作与发布规范](tools/design/README.md)：透明主体按六款确认稿标定，背景与三种形状按固定模板导出，每批生成深浅背景和小尺寸对照稿。新资源必须登记视觉复核结果；外轮廓、主体裁切、尺寸、格式或哈希错误阻止签名和发布，主体比例偏差超过 5% 时须填写复核原因。历史 PNG 只允许按固定哈希复用。此检查仅在制作和 CI 阶段运行，不增加电视端下载和运行工作。
+
+第 16 版新增 K歌、皮皮狗和剧迷，分别归入音乐音频、其他应用和影视视频。每款均提供[苹果风格](https://beatsad.github.io/quiet-tv-icons/?style=apple)和[拟物化](https://beatsad.github.io/quiet-tv-icons/?style=skeuo)的三种形状。新资源位于 `images/apple/v9/` 和 `images/skeuo/v5/`。三款可按名称搜索，未绑定包名，批量替换时需要手动确认。
 
 新增日历、通用投屏和电视管家，提供苹果风格与拟物化的三种形状。日历、电视管家归入系统工具，投屏归入投屏互联；三项均可手动选择，批量替换时须确认匹配。资源分别位于 `images/apple/v8/` 和 `images/skeuo/v4/`。第 14 版签名目录小于 256 KiB。
 
@@ -49,6 +51,6 @@ Quiet TV 图标库提供苹果风格 72 款、拟物化 71 款和 Apple 原生 7
 
 国际象棋、归档实用工具、图像捕捉、无线诊断、自动操作、脚本编辑器和 Siri AI 的新版圆角矩形使用 `images/macos-original/v3/`。「电视」的新版圆角矩形使用 `images/macos-original/v4/`。旧版图片可通过原链接下载。
 
-网页与电视签名目录使用同一组 Apple 原生素材。Quiet TV 2.0.2 及更新版本刷新图标库后，可在电视和配套手机扫码设置页选择「Apple 原生」。选择素材并确认后才替换桌面图标。重名条目在电视清单中用 macOS 前缀区分。第 15 版清单超过 256 KiB，Quiet TV 2.0.0 和 2.0.1 将继续使用设备上的已有目录，无法刷新至第 15 版。
+网页与电视签名目录使用同一组 Apple 原生素材。Quiet TV 2.0.2 及更新版本刷新图标库后，可在电视和配套手机扫码设置页选择「Apple 原生」。选择素材并确认后才替换桌面图标。重名条目在电视清单中用 macOS 前缀区分。自第 15 版起，签名清单超过 256 KiB，Quiet TV 2.0.0 和 2.0.1 将继续使用设备上的已有目录，无法刷新至当前版本。
 
 制作复核继续以 `macos-original.web.json` 为准。修订 Apple 原生图标时同步更新签名目录的图片描述。Apple 原生素材通过手动选择使用，匹配规则未绑定安卓包名。
